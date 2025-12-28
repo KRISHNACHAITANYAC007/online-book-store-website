@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="exp2regi.css">
+</head>
+<body>
+    <header>
+        <h1>CRIC BOOK</h1>
+        <div>Your one-stop shop for all books</div>
+    </header>
+    <nav class="home">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">New Releases</a></li>
+            <li><a href="#">Bestsellers</a></li>
+            <li><a href="#">Deals</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contacts</a></li>
+        </ul>
+    </nav>
+
+     
+    <div class="container">
+        <div class="registration-container">
+            <div class="registration-header">
+                <h2>Create Your Account</h2>
+                <p>Join our community of book lovers</p>
+            </div>
+            
+            <form class="registration-form">
+                <div class="name-fields">
+                    <div class="form-group">
+                        <label for="first-name">First Name</label>
+                        <input type="text" id="first-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="last-name">Last Name</label>
+                        <input type="text" id="last-name" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required minlength="8">
+                    <div class="password-strength">
+                        <div class="password-strength-bar" id="password-strength-bar"></div>
+                    </div>
+                    <small>Use 8 or more characters with a mix of letters, numbers & symbols</small>
+                </div>
+                
+                <div class="form-group">
+                    <label for="confirm-password">Confirm Password</label>
+                    <input type="password" id="confirm-password" required>
+                </div>
+                
+                <div class="terms">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></label>
+                </div>
+                
+                <button type="submit" class="submit-btn">Create Account</button>
+                
+                <div class="login-link">
+                    Already have an account? <a href="#">Log in</a>
+                </div>
+            </form>
+        </section>
+    </div>
+    <footer>
+        <p>&copy; 2007 CRICBOOK. All rights reserved.</p>
+        <p>Privacy Policy | Terms of Service | Shipping Policy</p>
+    </footer>
+</body>
+</html>
